@@ -1,0 +1,9 @@
+Metric,Value
+Historical Database Size Before Indexing (MiB),271.8
+Current Database Size With Indexes (MiB),391.6484375
+Additional Storage (MiB),119.84843749999999
+Storage Increase (%),44.094347866077996
+Query Time Without Index Usage (ms),80.55962494108826
+Query Time With Index Usage (ms),0.30820793472230434
+Query Speedup Factor,261.38076235341754
+Execution Time Reduction (%),99.61741637334126

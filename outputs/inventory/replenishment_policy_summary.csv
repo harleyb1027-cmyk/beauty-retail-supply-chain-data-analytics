@@ -1,0 +1,4 @@
+method,products,total_reorder_point,average_reorder_point,total_inventory_buffer,estimated_average_inventory,estimated_inventory_investment,estimated_annual_holding_cost,estimated_annual_ordering_cost,estimated_annual_relevant_cost
+Traditional,30,1062,35.4,322,4291.0,4380.29,1028.498963,804.7156580616581,1833.2146210616581
+Forecast Error-Based,30,1195,39.833333333333336,465,4434.0,4538.499999999999,1060.6345959999999,804.7156580616581,1865.350254061658
+Bias-Aware,30,1208,40.266666666666666,478,4447.0,4451.349999999999,1040.023586,804.7156580616581,1844.7392440616582

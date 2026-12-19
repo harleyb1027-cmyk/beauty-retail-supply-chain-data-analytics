@@ -1,0 +1,20 @@
+Metric,Value
+Planning products,30
+Safety stock methods,3
+Reorder point methods,3
+Order quantity strategies,2
+Original inventory policies,6
+Simulation days,29
+Original simulation records,5220
+Sensitivity scenarios,54
+Sensitivity simulation records,46980
+Pareto-efficient scenarios,5
+Baseline relevant cost,407.22
+Best original policy,P5_Forecast_Capped
+Best original policy fill rate (%),99.61
+Original policy cost reduction (%),32.23
+Original policy inventory reduction (%),59.17
+Original policy investment reduction (%),37.36
+Lowest-cost sensitivity scenario,P5_B0.50_M0
+Sensitivity scenario fill rate (%),99.61
+Sensitivity scenario cost reduction (%),32.86

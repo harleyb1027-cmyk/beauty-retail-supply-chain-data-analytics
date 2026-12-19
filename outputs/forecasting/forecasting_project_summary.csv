@@ -1,0 +1,28 @@
+Metric,Value
+Historical observation days,152
+Training days,92
+Validation days,31
+Testing days,29
+Selected products,30
+Continuous daily observations,4560
+Baseline models,4
+Statistical models,2
+Machine learning models,1
+Total forecasting models,7
+Engineered ML features,14
+Initial ML training samples,1920
+Final ML training samples,3720
+Validation prediction records,14700
+Testing prediction records,14700
+Selected model assignments,60
+Final daily forecast records,630
+Inventory planning scenarios,60
+Inventory planning variables,21
+Best testing model (7 days),Simple Exponential Smoothing
+Best testing WAPE (%) (7 days),28.27
+Best testing MAE (7 days),4.1
+WAPE reduction vs Naive (%) (7 days),33.96
+Best testing model (14 days),Simple Exponential Smoothing
+Best testing WAPE (%) (14 days),25.75
+Best testing MAE (14 days),7.51
+WAPE reduction vs Naive (%) (14 days),39.12

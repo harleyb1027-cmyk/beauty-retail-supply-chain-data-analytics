@@ -1,0 +1,13 @@
+Issue,Affected Records,Percentage (%)
+Missing Category Code,20339246,98.29122537070793
+Missing Brand,8757117,42.3195511104324
+Within-Chunk Duplicates,1109082,5.359737957670382
+Zero Price,104157,0.5033480179617684
+Missing Session,4598,0.022220246230096982
+Negative Price,131,0.0006330692162119845
+Missing Product ID,0,0.0
+Missing Category ID,0,0.0
+Missing User ID,0,0.0
+Missing or Invalid Price,0,0.0
+Invalid Timestamp,0,0.0
+Invalid Event Type,0,0.0

@@ -1,0 +1,7 @@
+﻿priority_sort,planning_priority,recommended_action,product_count,total_reviews,total_loves,out_of_stock_products,exclusive_products,online_only_products,total_child_variations,median_price_usd,product_share_pct
+1,P1 - Availability Investigation,Verify stock status and review replenishment inputs,11,11832,711500,11,5,0,0,38.0,0.8070432868672046
+2,P2 - Availability and Quality Review,Investigate availability and customer concerns,15,11742,884234,15,8,2,4,32.0,1.1005135730007336
+3,P3 - Maintain Availability,Review service targets and stock coverage,264,356638,17766804,0,99,19,159,40.5,19.369038884812912
+4,P4 - Customer Feedback Investigation,Investigate negative feedback before expansion,373,458396,30490978,0,117,31,283,38.0,27.366104181951577
+5,P5 - Assortment Opportunity Review,Evaluate visibility and assortment potential,421,136166,4621736,14,147,90,74,48.0,30.887747615553923
+6,P6 - Monitor,Monitor engagement and customer satisfaction,279,81024,4281891,16,74,49,64,42.0,20.46955245781365

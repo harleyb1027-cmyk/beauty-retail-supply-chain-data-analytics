@@ -1,0 +1,22 @@
+Validation Check,Status
+Purchase Event Count,PASS
+Product-Day Record Count,PASS
+Unique Product Count,PASS
+Observation Days,PASS
+First Observation Date,PASS
+Last Observation Date,PASS
+Estimated Sales Value,PASS
+Invalid Price Records,PASS
+Missing Product IDs,PASS
+Missing Timestamps,PASS
+Invalid Event Types,PASS
+Invalid Demand Records,PASS
+SQLite Structural Integrity,PASS
+Product-Date Key Uniqueness,PASS
+Product-Date Coverage,PASS
+Missing Keys,PASS
+Purchase Count Mismatches,PASS
+Sales Value Mismatches,PASS
+Average Price Mismatches,PASS
+Customer Count Mismatches,PASS
+Invalid Price Mismatches,PASS

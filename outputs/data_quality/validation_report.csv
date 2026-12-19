@@ -1,0 +1,10 @@
+Validation Check,Passed,Status
+Record count reconciliation,True,PASS
+No exact duplicates in original variables,True,PASS
+No missing product IDs,True,PASS
+No invalid timestamps,True,PASS
+Purchase events only,True,PASS
+Unique product-date combinations,True,PASS
+Purchase count reconciliation,True,PASS
+Estimated sales value reconciliation,True,PASS
+Price flag reconciliation,True,PASS

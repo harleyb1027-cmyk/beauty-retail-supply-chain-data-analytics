@@ -1,0 +1,11 @@
+abc_xyz_class,planning_priority,review_frequency,candidate_forecasting_approach,recommended_inventory_policy
+AX,High,Frequent,Statistical forecasting,Continuous review and calibrated safety stock
+AY,High,Frequent,Adaptive forecasting,Dynamic inventory buffers
+AZ,High,Frequent,Intermittency-aware forecasting,Flexible replenishment and exception monitoring
+BX,Medium,Regular,Statistical forecasting,Standard replenishment policy
+BY,Medium,Regular,Adaptive forecasting,Balanced inventory buffers
+BZ,Medium,Periodic,Intermittency-aware forecasting,Selective inventory buffers
+CX,Lower,Periodic,Simple baseline forecasting,Simplified replenishment
+CY,Lower,Periodic,Simple adaptive forecasting,Cost-conscious inventory control
+CZ,Lower,Periodic,Intermittent demand forecasting,Selective stocking and assortment review
+Unclassified,Review Required,Exception-based,Data quality investigation,Review missing sales value information

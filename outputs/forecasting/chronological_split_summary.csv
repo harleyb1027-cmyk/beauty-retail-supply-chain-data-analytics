@@ -1,0 +1,4 @@
+Period,Start Date,End Date,Calendar Days,Records,Unique Products,Observed Demand
+Training,2019-10-01,2019-12-31,92,442311,36278,780616
+Validation,2020-01-01,2020-01-31,31,149492,27376,263605
+Testing,2020-02-01,2020-02-29,29,145804,28515,241881

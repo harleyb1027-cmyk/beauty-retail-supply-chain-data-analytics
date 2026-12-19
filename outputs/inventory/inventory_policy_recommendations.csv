@@ -1,0 +1,6 @@
+business_scenario,minimum_fill_rate_pct,status,recommended_scenario,recommended_policy,buffer_multiplier,minimum_buffer,achieved_fill_rate_pct,lost_demand,total_relevant_cost,average_inventory_investment,cost_reduction_pct,investment_reduction_pct
+Cost-Focused,99.0,Feasible,P5_B0.50_M0,P5_Forecast_Capped,0.5,0,99.61046188091264,7,273.41800889315067,3022.0600000000004,32.857338066656006,40.03500477244501
+Efficiency-Focused,99.5,Feasible,P5_B0.50_M0,P5_Forecast_Capped,0.5,0,99.61046188091264,7,273.41800889315067,3022.0600000000004,32.857338066656006,40.03500477244501
+Balanced,99.75,Feasible,P6_B1.00_M0,P6_BiasAware_Capped,1.0,0,99.77740678909294,4,285.75005455342466,3337.4220689655176,29.82898460864397,33.77745695391424
+High Availability,99.9,Feasible,P4_B0.75_M0,P4_Traditional_Capped,0.75,0,100.0,0,367.58328662465755,3485.5868965517243,9.733376941415017,30.837507654728135
+Full Observed Fulfillment,100.0,Feasible,P4_B0.75_M0,P4_Traditional_Capped,0.75,0,100.0,0,367.58328662465755,3485.5868965517243,9.733376941415017,30.837507654728135

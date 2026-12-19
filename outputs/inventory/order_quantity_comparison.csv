@@ -1,0 +1,3 @@
+Policy,Total_Order_Quantity,Average_Coverage_Days,High_Coverage_Products
+EOQ with Supplier Constraints,7938,297.4071165271113,24
+Coverage-Constrained EOQ,4056,96.9128549277855,6

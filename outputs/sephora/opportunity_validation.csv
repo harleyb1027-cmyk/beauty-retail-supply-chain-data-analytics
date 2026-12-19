@@ -1,0 +1,13 @@
+﻿validation_check,passed,status
+Full reviewed product coverage,True,PASS
+Unique opportunity product IDs,True,PASS
+Review count reconciliation,True,PASS
+Eligible product reconciliation,True,PASS
+Opportunity segment reconciliation,True,PASS
+Planning priority reconciliation,True,PASS
+Valid engagement scores,True,PASS
+Valid satisfaction scores,True,PASS
+Ineligible products remain unscored,True,PASS
+Availability priorities are out of stock,True,PASS
+Availability priorities meet both thresholds,True,PASS
+Sensitivity scenario reconciliation,True,PASS

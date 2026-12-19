@@ -1,0 +1,7 @@
+policy,product_id,abc_xyz_class,lost_demand,stockout_days
+P2_Forecast_EOQ,5862313,BZ,4,2
+P3_BiasAware_EOQ,5862313,BZ,4,2
+P5_Forecast_Capped,5862313,BZ,4,2
+P6_BiasAware_Capped,5862313,BZ,4,2
+P2_Forecast_EOQ,5565820,AY,3,1
+P5_Forecast_Capped,5565820,AY,3,1

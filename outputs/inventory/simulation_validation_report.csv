@@ -1,0 +1,15 @@
+Validation Check,Passed,Status
+Complete simulation records,True,PASS
+Unique policy-product-date records,True,PASS
+Nonnegative ending inventory,True,PASS
+Demand conservation,True,PASS
+Inventory conservation,True,PASS
+Daily inventory continuity,True,PASS
+No future forecast origins,True,PASS
+Orders respect MOQ,True,PASS
+Orders respect supplier multiples,True,PASS
+Consistent lead times,True,PASS
+Nonnegative relevant costs,True,PASS
+Identical demand across policies,True,PASS
+Identical initial inventory across policies,True,PASS
+Purchase order pipeline conservation,True,PASS

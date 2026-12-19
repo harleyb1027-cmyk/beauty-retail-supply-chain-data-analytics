@@ -1,0 +1,4 @@
+method,products,total_buffer_units,average_buffer_units,median_buffer_units,maximum_buffer_units,zero_buffer_products,total_buffer_investment,unit_change_pct,investment_change_pct
+Traditional Demand-Based,30,322,10.733333333333333,6.0,47,0,725.4499999999999,0.0,0.0
+Forecast Error-Based,30,465,15.5,6.5,82,3,883.66,44.409937888198755,21.80853263491627
+Bias-Aware,30,478,15.933333333333334,4.0,108,7,796.5100000000001,48.4472049689441,9.795299469294939

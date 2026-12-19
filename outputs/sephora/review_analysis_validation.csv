@@ -1,0 +1,73 @@
+﻿table_name,validation_check,status
+product_review_summary,Review count reconciliation,PASS
+product_review_summary,Rating classification reconciliation,PASS
+product_review_summary,Valid average rating,PASS
+product_review_summary,Valid recommendation denominator,PASS
+product_review_summary,Valid recommended review count,PASS
+product_review_summary,Valid recommendation rate,PASS
+product_month_review,Review count reconciliation,PASS
+product_month_review,Rating classification reconciliation,PASS
+product_month_review,Valid average rating,PASS
+product_month_review,Valid recommendation denominator,PASS
+product_month_review,Valid recommended review count,PASS
+product_month_review,Valid recommendation rate,PASS
+rating_distribution,Review count reconciliation,PASS
+rating_distribution,Rating classification reconciliation,PASS
+rating_distribution,Valid average rating,PASS
+rating_distribution,Valid recommendation denominator,PASS
+rating_distribution,Valid recommended review count,PASS
+rating_distribution,Valid recommendation rate,PASS
+product_skin_type_review,Review count reconciliation,PASS
+product_skin_type_review,Rating classification reconciliation,PASS
+product_skin_type_review,Valid average rating,PASS
+product_skin_type_review,Valid recommendation denominator,PASS
+product_skin_type_review,Valid recommended review count,PASS
+product_skin_type_review,Valid recommendation rate,PASS
+overall_review_metrics,Review count reconciliation,PASS
+overall_review_metrics,Rating classification reconciliation,PASS
+overall_review_metrics,Valid average rating,PASS
+overall_review_metrics,Valid recommendation denominator,PASS
+overall_review_metrics,Valid recommended review count,PASS
+overall_review_metrics,Valid recommendation rate,PASS
+skincare_review_profiles,Review count reconciliation,PASS
+skincare_review_profiles,Rating classification reconciliation,PASS
+skincare_review_profiles,Valid average rating,PASS
+skincare_review_profiles,Valid recommendation denominator,PASS
+skincare_review_profiles,Valid recommended review count,PASS
+skincare_review_profiles,Valid recommendation rate,PASS
+monthly_review_summary,Review count reconciliation,PASS
+monthly_review_summary,Rating classification reconciliation,PASS
+monthly_review_summary,Valid average rating,PASS
+monthly_review_summary,Valid recommendation denominator,PASS
+monthly_review_summary,Valid recommended review count,PASS
+monthly_review_summary,Valid recommendation rate,PASS
+annual_review_summary,Review count reconciliation,PASS
+annual_review_summary,Rating classification reconciliation,PASS
+annual_review_summary,Valid average rating,PASS
+annual_review_summary,Valid recommendation denominator,PASS
+annual_review_summary,Valid recommended review count,PASS
+annual_review_summary,Valid recommendation rate,PASS
+skin_type_summary,Review count reconciliation,PASS
+skin_type_summary,Rating classification reconciliation,PASS
+skin_type_summary,Valid average rating,PASS
+skin_type_summary,Valid recommendation denominator,PASS
+skin_type_summary,Valid recommended review count,PASS
+skin_type_summary,Valid recommendation rate,PASS
+skincare_category_reviews,Review count reconciliation,PASS
+skincare_category_reviews,Rating classification reconciliation,PASS
+skincare_category_reviews,Valid average rating,PASS
+skincare_category_reviews,Valid recommendation denominator,PASS
+skincare_category_reviews,Valid recommended review count,PASS
+skincare_category_reviews,Valid recommendation rate,PASS
+skincare_brand_reviews,Review count reconciliation,PASS
+skincare_brand_reviews,Rating classification reconciliation,PASS
+skincare_brand_reviews,Valid average rating,PASS
+skincare_brand_reviews,Valid recommendation denominator,PASS
+skincare_brand_reviews,Valid recommended review count,PASS
+skincare_brand_reviews,Valid recommendation rate,PASS
+skincare_price_tier_reviews,Review count reconciliation,PASS
+skincare_price_tier_reviews,Rating classification reconciliation,PASS
+skincare_price_tier_reviews,Valid average rating,PASS
+skincare_price_tier_reviews,Valid recommendation denominator,PASS
+skincare_price_tier_reviews,Valid recommended review count,PASS
+skincare_price_tier_reviews,Valid recommendation rate,PASS
