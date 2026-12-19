@@ -1,0 +1,30 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Raw datasets
+*.zip
+/data/*
+!/data/README.md
+
+# Generated data and models
+/processed/
+/database/
+/models/
+*.db
+*.joblib
+*.pkl
+
+# Power BI
+/power_bi/
+*.pbix
+
+# Internal development files
+github_setup*.ipynb
+/docs/source_file_inventory.csv
