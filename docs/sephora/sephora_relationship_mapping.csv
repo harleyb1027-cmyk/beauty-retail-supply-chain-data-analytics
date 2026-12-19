@@ -1,0 +1,8 @@
+dimension_table,dimension_column,fact_table,fact_column,cardinality,cross_filter_direction,is_active
+dim_sephora_product,product_id,fact_sephora_catalog,product_id,One-to-Many,Single,True
+dim_sephora_product,product_id,fact_sephora_review_product,product_id,One-to-Many,Single,True
+dim_sephora_product,product_id,fact_sephora_review_month,product_id,One-to-Many,Single,True
+dim_sephora_product,product_id,fact_sephora_review_skin_type,product_id,One-to-Many,Single,True
+dim_sephora_product,product_id,fact_sephora_opportunity,product_id,One-to-Many,Single,True
+dim_sephora_review_month,review_month,fact_sephora_review_month,review_month,One-to-Many,Single,True
+dim_sephora_skin_type,skin_type,fact_sephora_review_skin_type,skin_type,One-to-Many,Single,True

@@ -1,0 +1,127 @@
+table_name,column_name,pandas_dtype,power_bi_data_type,missing_count,definition
+dim_sephora_product,product_id,string,Text,0,Source Sephora product identifier
+dim_sephora_product,product_name,string,Text,0,Product name
+dim_sephora_product,brand_id,int64,Text,0,Source brand identifier
+dim_sephora_product,brand_name,string,Text,0,Brand name
+dim_sephora_product,primary_category,string,Text,0,Primary category
+dim_sephora_product,secondary_category,string,Text,8,Secondary category
+dim_sephora_product,tertiary_category,string,Text,0,Tertiary category
+dim_sephora_product,price_tier,category,Text,0,Price tier
+dim_sephora_product,price_tier_sort,int8,Whole Number,0,Price tier sort
+dim_sephora_product,availability_status,object,Text,0,Availability status
+dim_sephora_product,limited_edition,bool,True/False,0,Limited edition
+dim_sephora_product,new,bool,True/False,0,New
+dim_sephora_product,online_only,bool,True/False,0,Online only
+dim_sephora_product,sephora_exclusive,bool,True/False,0,Sephora exclusive
+dim_sephora_product,has_variations,bool,True/False,0,Has variations
+dim_sephora_product,has_detailed_reviews,bool,True/False,0,Has detailed reviews
+dim_sephora_product,is_eligible,bool,True/False,0,Meets opportunity evidence and peer group requirements
+dim_sephora_product,opportunity_segment,object,Text,0,Exploratory opportunity classification
+dim_sephora_product,planning_priority,object,Text,0,Suggested investigation priority
+dim_sephora_product,priority_sort,int64,Whole Number,0,Priority sort
+dim_sephora_product,recommended_action,object,Text,0,Recommended action
+dim_sephora_review_month,review_month,datetime64[ns],Date,0,First calendar day of review month
+dim_sephora_review_month,year,int32,Whole Number,0,Year
+dim_sephora_review_month,month_number,int32,Whole Number,0,Month number
+dim_sephora_review_month,month_name,object,Text,0,Month name
+dim_sephora_review_month,year_month,object,Text,0,Year month
+dim_sephora_review_month,year_month_sort,int32,Whole Number,0,Year month sort
+dim_sephora_skin_type,skin_type,string,Text,0,"Self-reported skin type, including Unknown"
+fact_sephora_catalog,product_id,string,Text,0,Source Sephora product identifier
+fact_sephora_catalog,price_usd,float64,Decimal Number,0,Observed regular price in USD
+fact_sephora_catalog,sale_price_usd,float64,Decimal Number,8224,Sale price usd
+fact_sephora_catalog,value_price_usd,float64,Decimal Number,8043,Value price usd
+fact_sephora_catalog,effective_price_usd,float64,Decimal Number,0,Observed sale price or regular price
+fact_sephora_catalog,discount_amount_usd,float64,Decimal Number,0,Discount amount usd
+fact_sephora_catalog,discount_pct,float64,Decimal Number,0,Observed discount on a 0-100 scale
+fact_sephora_catalog,loves_count,int64,Whole Number,0,"Catalog customer interest proxy, not sales"
+fact_sephora_catalog,catalog_rating,float64,Decimal Number,278,Rating reported in product catalog
+fact_sephora_catalog,catalog_review_count,float64,Decimal Number,278,Review count reported in product catalog
+fact_sephora_catalog,out_of_stock,bool,True/False,0,Point-in-time out-of-stock flag
+fact_sephora_catalog,has_sale_price,bool,True/False,0,Has sale price
+fact_sephora_catalog,has_catalog_rating,bool,True/False,0,Has catalog rating
+fact_sephora_catalog,child_count,int64,Whole Number,0,"Observed child variation count, not verified SKU count"
+fact_sephora_catalog,child_min_price,float64,Decimal Number,5740,Child min price
+fact_sephora_catalog,child_max_price,float64,Decimal Number,5740,Child max price
+fact_sephora_catalog,product_count,int64,Whole Number,0,Product count
+fact_sephora_catalog,out_of_stock_count,int64,Whole Number,0,Integer indicator of snapshot unavailability
+fact_sephora_catalog,promotional_product_count,int64,Whole Number,0,Promotional product count
+fact_sephora_review_product,product_id,string,Text,0,Source Sephora product identifier
+fact_sephora_review_product,review_count,int64,Whole Number,0,Number of cleaned review records
+fact_sephora_review_product,rating_points,int64,Whole Number,0,Sum of individual star ratings
+fact_sephora_review_product,positive_reviews,int64,Whole Number,0,Reviews rated four or five stars
+fact_sephora_review_product,neutral_reviews,int64,Whole Number,0,Reviews rated three stars
+fact_sephora_review_product,negative_reviews,int64,Whole Number,0,Reviews rated one or two stars
+fact_sephora_review_product,valid_recommendations,int64,Whole Number,0,Nonmissing valid recommendation responses
+fact_sephora_review_product,recommended_reviews,int64,Whole Number,0,Valid responses recommending the product
+fact_sephora_review_product,helpfulness_points,float64,Decimal Number,0,Sum of valid helpfulness ratios
+fact_sephora_review_product,valid_helpfulness,int64,Whole Number,0,Number of valid helpfulness observations
+fact_sephora_review_month,product_id,string,Text,0,Source Sephora product identifier
+fact_sephora_review_month,review_month,datetime64[ns],Date,0,First calendar day of review month
+fact_sephora_review_month,review_count,int64,Whole Number,0,Number of cleaned review records
+fact_sephora_review_month,rating_points,int64,Whole Number,0,Sum of individual star ratings
+fact_sephora_review_month,positive_reviews,int64,Whole Number,0,Reviews rated four or five stars
+fact_sephora_review_month,neutral_reviews,int64,Whole Number,0,Reviews rated three stars
+fact_sephora_review_month,negative_reviews,int64,Whole Number,0,Reviews rated one or two stars
+fact_sephora_review_month,valid_recommendations,int64,Whole Number,0,Nonmissing valid recommendation responses
+fact_sephora_review_month,recommended_reviews,int64,Whole Number,0,Valid responses recommending the product
+fact_sephora_review_month,helpfulness_points,float64,Decimal Number,0,Sum of valid helpfulness ratios
+fact_sephora_review_month,valid_helpfulness,int64,Whole Number,0,Number of valid helpfulness observations
+fact_sephora_review_skin_type,product_id,string,Text,0,Source Sephora product identifier
+fact_sephora_review_skin_type,skin_type,string,Text,0,"Self-reported skin type, including Unknown"
+fact_sephora_review_skin_type,review_count,int64,Whole Number,0,Number of cleaned review records
+fact_sephora_review_skin_type,rating_points,int64,Whole Number,0,Sum of individual star ratings
+fact_sephora_review_skin_type,positive_reviews,int64,Whole Number,0,Reviews rated four or five stars
+fact_sephora_review_skin_type,neutral_reviews,int64,Whole Number,0,Reviews rated three stars
+fact_sephora_review_skin_type,negative_reviews,int64,Whole Number,0,Reviews rated one or two stars
+fact_sephora_review_skin_type,valid_recommendations,int64,Whole Number,0,Nonmissing valid recommendation responses
+fact_sephora_review_skin_type,recommended_reviews,int64,Whole Number,0,Valid responses recommending the product
+fact_sephora_review_skin_type,helpfulness_points,float64,Decimal Number,0,Sum of valid helpfulness ratios
+fact_sephora_review_skin_type,valid_helpfulness,int64,Whole Number,0,Number of valid helpfulness observations
+fact_sephora_opportunity,product_id,string,Text,0,Source Sephora product identifier
+fact_sephora_opportunity,loves_percentile,float64,Decimal Number,988,Loves percentile
+fact_sephora_opportunity,review_percentile,float64,Decimal Number,988,Review percentile
+fact_sephora_opportunity,rating_percentile,float64,Decimal Number,988,Rating percentile
+fact_sephora_opportunity,recommendation_percentile,float64,Decimal Number,988,Recommendation percentile
+fact_sephora_opportunity,engagement_score,float64,Decimal Number,988,Mean of category-relative engagement percentiles
+fact_sephora_opportunity,satisfaction_score,float64,Decimal Number,988,Mean of category-relative satisfaction percentiles
+fact_sephora_opportunity,combined_score,float64,Decimal Number,988,Mean of engagement and satisfaction scores
+fact_sephora_opportunity,eligible_category_peers,int64,Whole Number,0,Eligible category peers
+summary_sephora_rating_distribution,rating,int64,Whole Number,0,Rating
+summary_sephora_rating_distribution,review_count,int64,Whole Number,0,Number of cleaned review records
+summary_sephora_rating_distribution,rating_points,int64,Whole Number,0,Sum of individual star ratings
+summary_sephora_rating_distribution,positive_reviews,int64,Whole Number,0,Reviews rated four or five stars
+summary_sephora_rating_distribution,neutral_reviews,int64,Whole Number,0,Reviews rated three stars
+summary_sephora_rating_distribution,negative_reviews,int64,Whole Number,0,Reviews rated one or two stars
+summary_sephora_rating_distribution,valid_recommendations,int64,Whole Number,0,Nonmissing valid recommendation responses
+summary_sephora_rating_distribution,recommended_reviews,int64,Whole Number,0,Valid responses recommending the product
+summary_sephora_rating_distribution,helpfulness_points,float64,Decimal Number,0,Sum of valid helpfulness ratios
+summary_sephora_rating_distribution,valid_helpfulness,int64,Whole Number,0,Number of valid helpfulness observations
+summary_sephora_rating_distribution,average_review_rating,float64,Decimal Number,0,Average review rating
+summary_sephora_rating_distribution,positive_review_pct,float64,Decimal Number,0,Positive review pct
+summary_sephora_rating_distribution,negative_review_pct,float64,Decimal Number,0,Negative review pct
+summary_sephora_rating_distribution,recommendation_rate_pct,float64,Decimal Number,0,Recommendation rate pct
+summary_sephora_rating_distribution,average_helpfulness,float64,Decimal Number,0,Average helpfulness
+summary_sephora_rating_distribution,review_share_pct,float64,Decimal Number,0,Review share pct
+summary_sephora_opportunity_sensitivity,engagement_threshold,int64,Whole Number,0,Engagement threshold
+summary_sephora_opportunity_sensitivity,satisfaction_threshold,int64,Whole Number,0,Satisfaction threshold
+summary_sephora_opportunity_sensitivity,prioritize_products,int64,Whole Number,0,Prioritize products
+summary_sephora_opportunity_sensitivity,improve_products,int64,Whole Number,0,Improve products
+summary_sephora_opportunity_sensitivity,explore_products,int64,Whole Number,0,Explore products
+summary_sephora_opportunity_sensitivity,monitor_products,int64,Whole Number,0,Monitor products
+summary_sephora_opportunity_sensitivity,prioritize_out_of_stock,int64,Whole Number,0,Prioritize out of stock
+summary_sephora_opportunity_sensitivity,base_priority_overlap_pct,float64,Decimal Number,0,Jaccard similarity with base priority group
+summary_sephora_opportunity_sensitivity,is_base_case,bool,True/False,0,Is base case
+summary_sephora_pricing_correlation,variable_x,object,Text,0,Variable x
+summary_sephora_pricing_correlation,variable_y,object,Text,0,Variable y
+summary_sephora_pricing_correlation,observations,int64,Whole Number,0,Observations
+summary_sephora_pricing_correlation,pearson_r,float64,Decimal Number,0,Pearson r
+summary_sephora_pricing_correlation,pearson_p_value,float64,Decimal Number,0,Pearson p value
+summary_sephora_pricing_correlation,spearman_rho,float64,Decimal Number,0,Spearman rho
+summary_sephora_pricing_correlation,spearman_p_value,float64,Decimal Number,0,Spearman p value
+summary_sephora_pricing_correlation,pearson_adjusted_p,float64,Decimal Number,0,Pearson adjusted p
+summary_sephora_pricing_correlation,spearman_adjusted_p,float64,Decimal Number,0,Spearman adjusted p
+summary_sephora_review_coverage,primary_category,object,Text,0,Primary category
+summary_sephora_review_coverage,catalog_products,int64,Whole Number,0,Catalog products
+summary_sephora_review_coverage,reviewed_products,int64,Whole Number,0,Reviewed products
+summary_sephora_review_coverage,review_coverage_pct,float64,Decimal Number,0,Review coverage pct

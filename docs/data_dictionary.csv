@@ -1,0 +1,382 @@
+﻿table_name,column_name,pandas_dtype,recommended_power_bi_type,nullable,missing_values,description
+dim_date,date,datetime64[ns],Date,False,0,Date
+dim_date,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+dim_date,year,int32,Whole Number,False,0,Year
+dim_date,quarter,int32,Whole Number,False,0,Quarter
+dim_date,month_number,int32,Whole Number,False,0,Month number
+dim_date,month_name,object,Text,False,0,Month name
+dim_date,month_short,object,Text,False,0,Month short
+dim_date,year_month,object,Text,False,0,Year month
+dim_date,year_month_sort,int64,Whole Number,False,0,Year month sort
+dim_date,day_of_month,int32,Whole Number,False,0,Day of month
+dim_date,day_of_week,object,Text,False,0,Day of week
+dim_date,day_of_week_number,int32,Whole Number,False,0,Day of week number
+dim_date,is_weekend,bool,True/False,False,0,Is weekend
+dim_date,period,object,Text,False,0,Period
+dim_date,is_historical,bool,True/False,False,0,Is historical
+dim_product,product_id,string,Text,False,0,Unique product identifier; store as text.
+dim_product,product_label,string,Text,False,0,Product label
+dim_product,brand,string,Text,False,0,Brand
+dim_product,category_id,string,Text,False,0,Representative category identifier; store as text.
+dim_product,historical_abc_class,object,Text,False,0,Historical abc class
+dim_product,historical_xyz_class,object,Text,False,0,Historical xyz class
+dim_product,historical_abc_xyz_class,object,Text,False,0,ABC-XYZ classification using the full historical period.
+dim_product,training_abc_class,object,Text,True,40747,Training abc class
+dim_product,training_xyz_class,object,Text,True,40747,Training xyz class
+dim_product,training_abc_xyz_class,object,Text,True,40747,ABC-XYZ classification using training-period observations only.
+dim_product,is_selected_sku,bool,True/False,False,0,Is selected sku
+dim_product,analysis_scope,object,Text,False,0,Analysis scope
+dim_product,first_purchase_date,datetime64[ns],Date,False,0,First purchase date
+dim_product,last_purchase_date,datetime64[ns],Date,False,0,Last purchase date
+dim_forecast_model,model_key,int64,Whole Number,False,0,Model key
+dim_forecast_model,model,object,Text,False,0,Model
+dim_forecast_model,model_family,object,Text,False,0,Model family
+dim_forecast_horizon,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+dim_forecast_horizon,horizon_label,object,Text,False,0,Horizon label
+dim_forecast_horizon,planning_frequency,object,Text,False,0,Planning frequency
+dim_forecast_horizon,sort_order,int64,Whole Number,False,0,Sort order
+dim_inventory_policy,policy_key,int64,Whole Number,False,0,Policy key
+dim_inventory_policy,policy,object,Text,False,0,Policy
+dim_inventory_policy,buffer_method,object,Text,False,0,Buffer method
+dim_inventory_policy,order_quantity_method,object,Text,False,0,Order quantity method
+dim_inventory_policy,policy_label,object,Text,False,0,Policy label
+dim_inventory_policy,is_baseline,bool,True/False,False,0,Is baseline
+dim_segment_policy,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+dim_segment_policy,planning_priority,object,Text,False,0,Planning priority
+dim_segment_policy,review_frequency,object,Text,False,0,Review frequency
+dim_segment_policy,candidate_forecasting_approach,object,Text,False,0,Candidate forecasting approach
+dim_segment_policy,recommended_inventory_policy,object,Text,False,0,Recommended inventory policy
+fact_daily_demand,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+fact_daily_demand,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_daily_demand,purchase_count,int64,Whole Number,False,0,Observed purchase event count used as a demand proxy.
+fact_daily_demand,estimated_sales_value,float64,Decimal Number,True,105,Estimated value from valid positive purchase prices.
+fact_daily_demand,average_price,float64,Decimal Number,True,105,Average valid purchase price within the observation group.
+fact_daily_demand,unique_customers,int64,Whole Number,False,0,Distinct customers within a product-date group; non-additive.
+fact_daily_demand,invalid_price_count,int64,Whole Number,False,0,Invalid price count
+fact_product_profile,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_product_profile,total_purchase_events,int64,Whole Number,False,0,Total purchase events
+fact_product_profile,estimated_sales_value,float64,Decimal Number,True,5,Estimated value from valid positive purchase prices.
+fact_product_profile,observed_purchase_days,int64,Whole Number,False,0,Observed purchase days
+fact_product_profile,mean_daily_demand,float64,Decimal Number,False,0,Mean daily demand
+fact_product_profile,daily_demand_std,float64,Decimal Number,False,0,Daily demand std
+fact_product_profile,demand_cv,float64,Decimal Number,False,0,Demand cv
+fact_product_profile,purchase_frequency_pct,float64,Decimal Number,False,0,Purchase frequency pct
+fact_product_profile,average_demand_interval,float64,Decimal Number,False,0,Average demand interval
+fact_product_profile,historical_value_rank,int64,Whole Number,False,0,Historical value rank
+fact_product_profile,historical_cumulative_value_pct,float64,Decimal Number,False,0,Historical cumulative value pct
+fact_product_profile,demand_rank,int64,Whole Number,False,0,Demand rank
+fact_product_profile,demand_share_pct,float64,Decimal Number,False,0,Demand share pct
+fact_product_profile,peak_daily_demand,int64,Whole Number,False,0,Peak daily demand
+fact_product_profile,historical_days,int64,Whole Number,False,0,Historical days
+fact_product_profile,zero_observation_days,int64,Whole Number,False,0,Zero observation days
+summary_demand_concentration,Top Products (%),int64,Whole Number,False,0,Top products (%)
+summary_demand_concentration,Number of Products,int64,Whole Number,False,0,Number of products
+summary_demand_concentration,Cumulative Demand,int64,Whole Number,False,0,Cumulative demand
+summary_demand_concentration,Demand Contribution (%),float64,Decimal Number,False,0,Demand contribution (%)
+fact_forecast_daily,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_forecast_daily,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_forecast_daily,model,object,Text,False,0,Model
+fact_forecast_daily,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+fact_forecast_daily,forecast_origin,datetime64[ns],Date,False,0,Forecast origin
+fact_forecast_daily,forecast_date,datetime64[ns],Date,False,0,Forecast date
+fact_forecast_daily,forecast_step,int64,Whole Number,False,0,Forecast step
+fact_forecast_daily,actual,int64,Whole Number,False,0,Observed purchase-event demand proxy.
+fact_forecast_daily,forecast,float64,Decimal Number,False,0,Predicted purchase-event demand.
+fact_forecast_daily,error,float64,Decimal Number,False,0,Forecast minus actual demand.
+fact_forecast_daily,absolute_error,float64,Decimal Number,False,0,Absolute forecast error.
+fact_forecast_daily,squared_error,float64,Decimal Number,False,0,Squared forecast error.
+fact_forecast_daily,evaluation_period,object,Text,False,0,Evaluation period
+fact_forecast_daily,model_key,int64,Whole Number,False,0,Model key
+fact_forecast_daily,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+fact_forecast_daily,forecast_origin_key,int64,Whole Number,False,0,Forecast origin key
+fact_forecast_daily,selected_model,object,Text,False,0,Selected model
+fact_forecast_daily,is_selected_model,bool,True/False,False,0,Model selected using validation-period performance.
+fact_forecast_horizon,evaluation_period,object,Text,False,0,Evaluation period
+fact_forecast_horizon,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_forecast_horizon,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_forecast_horizon,model,object,Text,False,0,Model
+fact_forecast_horizon,model_key,int64,Whole Number,False,0,Model key
+fact_forecast_horizon,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+fact_forecast_horizon,forecast_origin,datetime64[ns],Date,False,0,Forecast origin
+fact_forecast_horizon,forecast_origin_key,int64,Whole Number,False,0,Forecast origin key
+fact_forecast_horizon,is_selected_model,bool,True/False,False,0,Model selected using validation-period performance.
+fact_forecast_horizon,actual,int64,Whole Number,False,0,Observed purchase-event demand proxy.
+fact_forecast_horizon,forecast,float64,Decimal Number,False,0,Predicted purchase-event demand.
+fact_forecast_horizon,forecast_days,int64,Whole Number,False,0,Forecast days
+fact_forecast_horizon,forecast_end_date,datetime64[ns],Date,False,0,Forecast end date
+fact_forecast_horizon,error,float64,Decimal Number,False,0,Forecast minus actual demand.
+fact_forecast_horizon,absolute_error,float64,Decimal Number,False,0,Absolute forecast error.
+fact_forecast_horizon,squared_error,float64,Decimal Number,False,0,Squared forecast error.
+fact_forecast_horizon,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+fact_final_forecast,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_final_forecast,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_final_forecast,model,object,Text,False,0,Model
+fact_final_forecast,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+fact_final_forecast,forecast_origin,datetime64[ns],Date,False,0,Forecast origin
+fact_final_forecast,forecast_date,datetime64[ns],Date,False,0,Forecast date
+fact_final_forecast,forecast_step,int64,Whole Number,False,0,Forecast step
+fact_final_forecast,forecast,float64,Decimal Number,False,0,Predicted purchase-event demand.
+fact_final_forecast,model_key,int64,Whole Number,False,0,Model key
+fact_final_forecast,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+fact_final_forecast,forecast_origin_key,int64,Whole Number,False,0,Forecast origin key
+fact_final_forecast,forecast_status,object,Text,False,0,Forecast status
+fact_forecast_uncertainty,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_forecast_uncertainty,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_forecast_uncertainty,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+fact_forecast_uncertainty,model,object,Text,False,0,Model
+fact_forecast_uncertainty,error_observations,int64,Whole Number,False,0,Error observations
+fact_forecast_uncertainty,mean_demand_error,float64,Decimal Number,False,0,Mean demand error
+fact_forecast_uncertainty,forecast_error_std,float64,Decimal Number,False,0,Forecast error std
+fact_forecast_uncertainty,forecast_error_rmse,float64,Decimal Number,False,0,Forecast error rmse
+fact_forecast_uncertainty,mean_absolute_error,float64,Decimal Number,False,0,Mean absolute error
+fact_forecast_uncertainty,underforecast_frequency_pct,float64,Decimal Number,False,0,Underforecast frequency pct
+fact_forecast_uncertainty,uncertainty_reliability,object,Text,False,0,Uncertainty reliability
+summary_forecast_performance,evaluation_period,object,Text,False,0,Evaluation period
+summary_forecast_performance,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+summary_forecast_performance,strategy,object,Text,False,0,Strategy
+summary_forecast_performance,observations,int64,Whole Number,False,0,Observations
+summary_forecast_performance,actual_demand,int64,Whole Number,False,0,Actual demand
+summary_forecast_performance,forecast_demand,float64,Decimal Number,False,0,Forecast demand
+summary_forecast_performance,total_error,float64,Decimal Number,False,0,Total error
+summary_forecast_performance,total_absolute_error,float64,Decimal Number,False,0,Total absolute error
+summary_forecast_performance,total_squared_error,float64,Decimal Number,False,0,Total squared error
+summary_forecast_performance,wape_pct,float64,Decimal Number,False,0,Weighted absolute percentage error on a 0-100 scale.
+summary_forecast_performance,bias_pct,float64,Decimal Number,False,0,Signed forecast bias on a percentage scale.
+summary_forecast_performance,mae,float64,Decimal Number,False,0,Mae
+summary_forecast_performance,rmse,float64,Decimal Number,False,0,Rmse
+summary_forecast_performance,evaluation_grain,object,Text,False,0,Evaluation grain
+forecast_model_registry,product_id,string,Text,False,0,Unique product identifier; store as text.
+forecast_model_registry,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+forecast_model_registry,selected_model,object,Text,False,0,Selected model
+dim_supplier_parameters,product_id,string,Text,False,0,Unique product identifier; store as text.
+dim_supplier_parameters,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+dim_supplier_parameters,total_demand,int64,Whole Number,False,0,Total demand
+dim_supplier_parameters,estimated_sales_value,float64,Decimal Number,False,0,Estimated value from valid positive purchase prices.
+dim_supplier_parameters,estimated_selling_price,float64,Decimal Number,False,0,Estimated selling price
+dim_supplier_parameters,supplier_lead_time,int64,Whole Number,False,0,Simulated supplier lead time in calendar days.
+dim_supplier_parameters,minimum_order_quantity,int64,Whole Number,False,0,Simulated minimum replenishment order quantity.
+dim_supplier_parameters,order_multiple,int64,Whole Number,False,0,Order multiple
+dim_supplier_parameters,procurement_cost_ratio,float64,Decimal Number,False,0,Procurement cost ratio
+dim_supplier_parameters,unit_procurement_cost,float64,Decimal Number,False,0,Unit procurement cost
+dim_supplier_parameters,ordering_cost,float64,Decimal Number,False,0,Ordering cost
+dim_supplier_parameters,annual_holding_rate,float64,Decimal Number,False,0,Annual holding rate
+dim_supplier_parameters,annual_holding_cost_per_unit,float64,Decimal Number,False,0,Annual holding cost per unit
+dim_supplier_parameters,daily_holding_cost_per_unit,float64,Decimal Number,False,0,Daily holding cost per unit
+dim_supplier_parameters,shortage_penalty_per_unit,float64,Decimal Number,False,0,Shortage penalty per unit
+dim_supplier_parameters,parameter_source,object,Text,False,0,Parameter source
+fact_replenishment_planning,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_replenishment_planning,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_replenishment_planning,model,object,Text,False,0,Model
+fact_replenishment_planning,horizon,int64,Whole Number,False,0,Forecast horizon in calendar days.
+fact_replenishment_planning,forecast_origin,object,Text,False,0,Forecast origin
+fact_replenishment_planning,forecast_start,object,Text,False,0,Forecast start
+fact_replenishment_planning,forecast_end,object,Text,False,0,Forecast end
+fact_replenishment_planning,forecast_horizon_demand,float64,Decimal Number,False,0,Forecast horizon demand
+fact_replenishment_planning,average_daily_forecast,float64,Decimal Number,False,0,Average daily forecast
+fact_replenishment_planning,error_observations,int64,Whole Number,False,0,Error observations
+fact_replenishment_planning,mean_demand_error,float64,Decimal Number,False,0,Mean demand error
+fact_replenishment_planning,forecast_error_std,float64,Decimal Number,False,0,Forecast error std
+fact_replenishment_planning,forecast_error_rmse,float64,Decimal Number,False,0,Forecast error rmse
+fact_replenishment_planning,mean_absolute_error,float64,Decimal Number,False,0,Mean absolute error
+fact_replenishment_planning,underforecast_frequency_pct,float64,Decimal Number,False,0,Underforecast frequency pct
+fact_replenishment_planning,uncertainty_reliability,object,Text,False,0,Uncertainty reliability
+fact_replenishment_planning,training_mean_daily_demand,float64,Decimal Number,False,0,Training mean daily demand
+fact_replenishment_planning,training_daily_demand_std,float64,Decimal Number,False,0,Training daily demand std
+fact_replenishment_planning,training_cv,float64,Decimal Number,False,0,Training cv
+fact_replenishment_planning,training_purchase_frequency_pct,float64,Decimal Number,False,0,Training purchase frequency pct
+fact_replenishment_planning,training_estimated_sales_value,float64,Decimal Number,False,0,Training estimated sales value
+fact_replenishment_planning,estimated_selling_price,float64,Decimal Number,False,0,Estimated selling price
+fact_replenishment_planning,supplier_lead_time,int64,Whole Number,False,0,Simulated supplier lead time in calendar days.
+fact_replenishment_planning,minimum_order_quantity,int64,Whole Number,False,0,Simulated minimum replenishment order quantity.
+fact_replenishment_planning,order_multiple,int64,Whole Number,False,0,Order multiple
+fact_replenishment_planning,procurement_cost_ratio,float64,Decimal Number,False,0,Procurement cost ratio
+fact_replenishment_planning,unit_procurement_cost,float64,Decimal Number,False,0,Unit procurement cost
+fact_replenishment_planning,ordering_cost,float64,Decimal Number,False,0,Ordering cost
+fact_replenishment_planning,annual_holding_rate,float64,Decimal Number,False,0,Annual holding rate
+fact_replenishment_planning,annual_holding_cost_per_unit,float64,Decimal Number,False,0,Annual holding cost per unit
+fact_replenishment_planning,daily_holding_cost_per_unit,float64,Decimal Number,False,0,Daily holding cost per unit
+fact_replenishment_planning,shortage_penalty_per_unit,float64,Decimal Number,False,0,Shortage penalty per unit
+fact_replenishment_planning,parameter_source,object,Text,False,0,Parameter source
+fact_replenishment_planning,target_cycle_service_level,float64,Decimal Number,False,0,Target cycle service level
+fact_replenishment_planning,z_score,float64,Decimal Number,False,0,Z score
+fact_replenishment_planning,target_service_level_pct,float64,Decimal Number,False,0,Target service level pct
+fact_replenishment_planning,traditional_safety_stock_raw,float64,Decimal Number,False,0,Traditional safety stock raw
+fact_replenishment_planning,forecast_safety_stock_raw,float64,Decimal Number,False,0,Forecast safety stock raw
+fact_replenishment_planning,bias_aware_buffer_raw,float64,Decimal Number,False,0,Bias aware buffer raw
+fact_replenishment_planning,traditional_safety_stock,int64,Whole Number,False,0,Traditional safety stock
+fact_replenishment_planning,forecast_safety_stock,int64,Whole Number,False,0,Forecast safety stock
+fact_replenishment_planning,bias_aware_buffer,int64,Whole Number,False,0,Bias aware buffer
+fact_replenishment_planning,traditional_safety_stock_value,float64,Decimal Number,False,0,Traditional safety stock value
+fact_replenishment_planning,forecast_safety_stock_value,float64,Decimal Number,False,0,Forecast safety stock value
+fact_replenishment_planning,bias_aware_buffer_value,float64,Decimal Number,False,0,Bias aware buffer value
+fact_replenishment_planning,buffer_difference,int64,Whole Number,False,0,Buffer difference
+fact_replenishment_planning,bias_adjustment_effect,int64,Whole Number,False,0,Bias adjustment effect
+fact_replenishment_planning,traditional_lead_time_demand,float64,Decimal Number,False,0,Traditional lead time demand
+fact_replenishment_planning,traditional_rop,int64,Whole Number,False,0,Traditional rop
+fact_replenishment_planning,forecast_rop,int64,Whole Number,False,0,Forecast rop
+fact_replenishment_planning,bias_aware_rop,int64,Whole Number,False,0,Bias aware rop
+fact_replenishment_planning,annualized_demand,float64,Decimal Number,False,0,Annualized demand
+fact_replenishment_planning,eoq_raw,float64,Decimal Number,False,0,Eoq raw
+fact_replenishment_planning,eoq_rounded,int64,Whole Number,False,0,Eoq rounded
+fact_replenishment_planning,moq_adjusted_quantity,int64,Whole Number,False,0,Moq adjusted quantity
+fact_replenishment_planning,recommended_order_quantity,int64,Whole Number,False,0,Recommended order quantity
+fact_replenishment_planning,moq_binding,bool,True/False,False,0,Moq binding
+fact_replenishment_planning,order_multiple_adjustment,int64,Whole Number,False,0,Order multiple adjustment
+fact_replenishment_planning,estimated_orders_per_year,float64,Decimal Number,False,0,Estimated orders per year
+fact_replenishment_planning,annual_ordering_cost,float64,Decimal Number,False,0,Annual ordering cost
+fact_replenishment_planning,average_cycle_stock,float64,Decimal Number,False,0,Average cycle stock
+fact_replenishment_planning,annual_cycle_holding_cost,float64,Decimal Number,False,0,Annual cycle holding cost
+fact_replenishment_planning,annual_relevant_cycle_cost,float64,Decimal Number,False,0,Annual relevant cycle cost
+fact_replenishment_planning,order_investment,float64,Decimal Number,False,0,Order investment
+fact_replenishment_planning,order_coverage_days,float64,Decimal Number,False,0,Order coverage days
+fact_replenishment_planning,coverage_risk_flag,object,Text,False,0,Coverage risk flag
+fact_replenishment_planning,coverage_quantity_limit,int64,Whole Number,False,0,Coverage quantity limit
+fact_replenishment_planning,coverage_adjusted_order_quantity,int64,Whole Number,False,0,Coverage adjusted order quantity
+fact_replenishment_planning,adjusted_coverage_days,float64,Decimal Number,False,0,Adjusted coverage days
+fact_replenishment_planning,moq_coverage_conflict,bool,True/False,False,0,Moq coverage conflict
+fact_replenishment_planning,order_quantity_reduction_pct,float64,Decimal Number,False,0,Order quantity reduction pct
+fact_replenishment_planning,planning_as_of_date,datetime64[s],Date,False,0,Planning as of date
+fact_replenishment_planning,planning_period,object,Text,False,0,Planning period
+fact_inventory_daily,policy,object,Text,False,0,Policy
+fact_inventory_daily,product_id,string,Text,False,0,Unique product identifier; store as text.
+fact_inventory_daily,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+fact_inventory_daily,date,datetime64[ns],Date,False,0,Date
+fact_inventory_daily,supplier_lead_time,int64,Whole Number,False,0,Simulated supplier lead time in calendar days.
+fact_inventory_daily,forecast_origin_used,object,Text,True,1740,Forecast origin used
+fact_inventory_daily,beginning_inventory,int64,Whole Number,False,0,Beginning inventory
+fact_inventory_daily,receipts,int64,Whole Number,False,0,Receipts
+fact_inventory_daily,demand,int64,Whole Number,False,0,Demand
+fact_inventory_daily,fulfilled_demand,int64,Whole Number,False,0,Fulfilled demand
+fact_inventory_daily,lost_demand,int64,Whole Number,False,0,Lost demand
+fact_inventory_daily,ending_inventory,int64,Whole Number,False,0,Simulated end-of-day on-hand inventory; semi-additive.
+fact_inventory_daily,pipeline_before_order,int64,Whole Number,False,0,Pipeline before order
+fact_inventory_daily,inventory_position_before_order,int64,Whole Number,False,0,Inventory position before order
+fact_inventory_daily,expected_lead_time_demand,float64,Decimal Number,False,0,Expected lead time demand
+fact_inventory_daily,inventory_buffer,int64,Whole Number,False,0,Inventory buffer
+fact_inventory_daily,reorder_point,int64,Whole Number,False,0,Reorder point
+fact_inventory_daily,order_placed,int64,Whole Number,False,0,Order placed
+fact_inventory_daily,scheduled_arrival_date,object,Text,True,5068,Scheduled arrival date
+fact_inventory_daily,outstanding_inventory,int64,Whole Number,False,0,Outstanding inventory
+fact_inventory_daily,stockout_flag,int64,Whole Number,False,0,Stockout flag
+fact_inventory_daily,inventory_value,float64,Decimal Number,False,0,Simulated end-of-day inventory investment.
+fact_inventory_daily,holding_cost,float64,Decimal Number,False,0,Holding cost
+fact_inventory_daily,ordering_cost,float64,Decimal Number,False,0,Ordering cost
+fact_inventory_daily,shortage_cost,float64,Decimal Number,False,0,Shortage cost
+fact_inventory_daily,relevant_cost,float64,Decimal Number,False,0,Relevant cost
+fact_inventory_daily,policy_key,int64,Whole Number,False,0,Policy key
+fact_inventory_daily,date_key,int64,Whole Number,False,0,Calendar date identifier in YYYYMMDD format.
+fact_inventory_daily,simulation_period,object,Text,False,0,Simulation period
+fact_inventory_daily,data_source,object,Text,False,0,Data source
+summary_inventory_policy,policy,object,Text,False,0,Policy
+summary_inventory_policy,policy_key,int64,Whole Number,False,0,Policy key
+summary_inventory_policy,simulation_days,int64,Whole Number,False,0,Simulation days
+summary_inventory_policy,products,int64,Whole Number,False,0,Products
+summary_inventory_policy,total_demand,int64,Whole Number,False,0,Total demand
+summary_inventory_policy,fulfilled_demand,int64,Whole Number,False,0,Fulfilled demand
+summary_inventory_policy,lost_demand,int64,Whole Number,False,0,Lost demand
+summary_inventory_policy,stockout_sku_days,int64,Whole Number,False,0,Stockout sku days
+summary_inventory_policy,total_inventory_days,int64,Whole Number,False,0,Total inventory days
+summary_inventory_policy,total_inventory_value_days,float64,Decimal Number,False,0,Total inventory value days
+summary_inventory_policy,holding_cost,float64,Decimal Number,False,0,Holding cost
+summary_inventory_policy,ordering_cost,float64,Decimal Number,False,0,Ordering cost
+summary_inventory_policy,shortage_cost,float64,Decimal Number,False,0,Shortage cost
+summary_inventory_policy,total_relevant_cost,float64,Decimal Number,False,0,"Simulated holding, ordering, and shortage costs."
+summary_inventory_policy,fill_rate_pct,float64,Decimal Number,False,0,"Fulfilled demand divided by total demand, multiplied by 100."
+summary_inventory_policy,average_daily_inventory,float64,Decimal Number,False,0,Average daily inventory
+summary_inventory_policy,average_inventory_investment,float64,Decimal Number,False,0,Average daily simulated inventory investment.
+summary_inventory_policy,cost_reduction_pct,float64,Decimal Number,False,0,Cost reduction pct
+summary_inventory_policy,inventory_reduction_pct,float64,Decimal Number,False,0,Inventory reduction pct
+summary_inventory_policy,investment_reduction_pct,float64,Decimal Number,False,0,Investment reduction pct
+summary_safety_stock,method,object,Text,False,0,Method
+summary_safety_stock,products,int64,Whole Number,False,0,Products
+summary_safety_stock,total_buffer_units,int64,Whole Number,False,0,Total buffer units
+summary_safety_stock,average_buffer_units,float64,Decimal Number,False,0,Average buffer units
+summary_safety_stock,median_buffer_units,float64,Decimal Number,False,0,Median buffer units
+summary_safety_stock,maximum_buffer_units,int64,Whole Number,False,0,Maximum buffer units
+summary_safety_stock,zero_buffer_products,int64,Whole Number,False,0,Zero buffer products
+summary_safety_stock,total_buffer_investment,float64,Decimal Number,False,0,Total buffer investment
+summary_safety_stock,unit_change_pct,float64,Decimal Number,False,0,Unit change pct
+summary_safety_stock,investment_change_pct,float64,Decimal Number,False,0,Investment change pct
+summary_order_quantity,Policy,object,Text,False,0,Policy
+summary_order_quantity,Total_Order_Quantity,int64,Whole Number,False,0,Total order quantity
+summary_order_quantity,Average_Coverage_Days,float64,Decimal Number,False,0,Average coverage days
+summary_order_quantity,High_Coverage_Products,int64,Whole Number,False,0,High coverage products
+summary_segment_inventory,policy,object,Text,False,0,Policy
+summary_segment_inventory,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+summary_segment_inventory,products,int64,Whole Number,False,0,Products
+summary_segment_inventory,total_demand,int64,Whole Number,False,0,Total demand
+summary_segment_inventory,fulfilled_demand,int64,Whole Number,False,0,Fulfilled demand
+summary_segment_inventory,lost_demand,int64,Whole Number,False,0,Lost demand
+summary_segment_inventory,stockout_sku_days,int64,Whole Number,False,0,Stockout sku days
+summary_segment_inventory,inventory_value_days,float64,Decimal Number,False,0,Inventory value days
+summary_segment_inventory,total_relevant_cost,float64,Decimal Number,False,0,"Simulated holding, ordering, and shortage costs."
+summary_segment_inventory,fill_rate_pct,float64,Decimal Number,False,0,"Fulfilled demand divided by total demand, multiplied by 100."
+summary_segment_inventory,average_inventory_investment,float64,Decimal Number,False,0,Average daily simulated inventory investment.
+inventory_stockout_products,policy,object,Text,False,0,Policy
+inventory_stockout_products,product_id,string,Text,False,0,Unique product identifier; store as text.
+inventory_stockout_products,abc_xyz_class,object,Text,False,0,ABC-XYZ classification; interpretation depends on table scope.
+inventory_stockout_products,lost_demand,int64,Whole Number,False,0,Lost demand
+inventory_stockout_products,stockout_days,int64,Whole Number,False,0,Stockout days
+fact_inventory_sensitivity,scenario_id,object,Text,False,0,Scenario id
+fact_inventory_sensitivity,policy,object,Text,False,0,Policy
+fact_inventory_sensitivity,buffer_multiplier,float64,Decimal Number,False,0,Buffer multiplier
+fact_inventory_sensitivity,minimum_buffer,int64,Whole Number,False,0,Minimum buffer
+fact_inventory_sensitivity,total_demand,int64,Whole Number,False,0,Total demand
+fact_inventory_sensitivity,fulfilled_demand,int64,Whole Number,False,0,Fulfilled demand
+fact_inventory_sensitivity,lost_demand,int64,Whole Number,False,0,Lost demand
+fact_inventory_sensitivity,stockout_sku_days,int64,Whole Number,False,0,Stockout sku days
+fact_inventory_sensitivity,inventory_unit_days,int64,Whole Number,False,0,Inventory unit days
+fact_inventory_sensitivity,inventory_value_days,float64,Decimal Number,False,0,Inventory value days
+fact_inventory_sensitivity,replenishment_orders,int64,Whole Number,False,0,Replenishment orders
+fact_inventory_sensitivity,total_holding_cost,float64,Decimal Number,False,0,Total holding cost
+fact_inventory_sensitivity,total_ordering_cost,float64,Decimal Number,False,0,Total ordering cost
+fact_inventory_sensitivity,total_shortage_cost,float64,Decimal Number,False,0,Total shortage cost
+fact_inventory_sensitivity,total_relevant_cost,float64,Decimal Number,False,0,"Simulated holding, ordering, and shortage costs."
+fact_inventory_sensitivity,fill_rate_pct,float64,Decimal Number,False,0,"Fulfilled demand divided by total demand, multiplied by 100."
+fact_inventory_sensitivity,average_portfolio_inventory,float64,Decimal Number,False,0,Average portfolio inventory
+fact_inventory_sensitivity,average_inventory_investment,float64,Decimal Number,False,0,Average daily simulated inventory investment.
+fact_inventory_sensitivity,cost_reduction_pct,float64,Decimal Number,False,0,Cost reduction pct
+fact_inventory_sensitivity,investment_reduction_pct,float64,Decimal Number,False,0,Investment reduction pct
+fact_inventory_sensitivity,pareto_efficient,bool,True/False,False,0,Non-dominated scenario based on cost and fill rate.
+fact_inventory_sensitivity,policy_key,int64,Whole Number,False,0,Policy key
+fact_inventory_sensitivity,analysis_type,object,Text,False,0,Analysis type
+summary_pareto_frontier,scenario_id,object,Text,False,0,Scenario id
+summary_pareto_frontier,policy,object,Text,False,0,Policy
+summary_pareto_frontier,buffer_multiplier,float64,Decimal Number,False,0,Buffer multiplier
+summary_pareto_frontier,minimum_buffer,int64,Whole Number,False,0,Minimum buffer
+summary_pareto_frontier,total_demand,int64,Whole Number,False,0,Total demand
+summary_pareto_frontier,fulfilled_demand,int64,Whole Number,False,0,Fulfilled demand
+summary_pareto_frontier,lost_demand,int64,Whole Number,False,0,Lost demand
+summary_pareto_frontier,stockout_sku_days,int64,Whole Number,False,0,Stockout sku days
+summary_pareto_frontier,inventory_unit_days,int64,Whole Number,False,0,Inventory unit days
+summary_pareto_frontier,inventory_value_days,float64,Decimal Number,False,0,Inventory value days
+summary_pareto_frontier,replenishment_orders,int64,Whole Number,False,0,Replenishment orders
+summary_pareto_frontier,total_holding_cost,float64,Decimal Number,False,0,Total holding cost
+summary_pareto_frontier,total_ordering_cost,float64,Decimal Number,False,0,Total ordering cost
+summary_pareto_frontier,total_shortage_cost,float64,Decimal Number,False,0,Total shortage cost
+summary_pareto_frontier,total_relevant_cost,float64,Decimal Number,False,0,"Simulated holding, ordering, and shortage costs."
+summary_pareto_frontier,fill_rate_pct,float64,Decimal Number,False,0,"Fulfilled demand divided by total demand, multiplied by 100."
+summary_pareto_frontier,average_portfolio_inventory,float64,Decimal Number,False,0,Average portfolio inventory
+summary_pareto_frontier,average_inventory_investment,float64,Decimal Number,False,0,Average daily simulated inventory investment.
+summary_pareto_frontier,cost_reduction_pct,float64,Decimal Number,False,0,Cost reduction pct
+summary_pareto_frontier,investment_reduction_pct,float64,Decimal Number,False,0,Investment reduction pct
+summary_pareto_frontier,pareto_efficient,bool,True/False,False,0,Non-dominated scenario based on cost and fill rate.
+summary_policy_recommendations,business_scenario,object,Text,False,0,Business scenario
+summary_policy_recommendations,minimum_fill_rate_pct,float64,Decimal Number,False,0,Minimum fill rate pct
+summary_policy_recommendations,status,object,Text,False,0,Status
+summary_policy_recommendations,recommended_scenario,object,Text,False,0,Recommended scenario
+summary_policy_recommendations,recommended_policy,object,Text,False,0,Recommended policy
+summary_policy_recommendations,buffer_multiplier,float64,Decimal Number,False,0,Buffer multiplier
+summary_policy_recommendations,minimum_buffer,int64,Whole Number,False,0,Minimum buffer
+summary_policy_recommendations,achieved_fill_rate_pct,float64,Decimal Number,False,0,Achieved fill rate pct
+summary_policy_recommendations,lost_demand,int64,Whole Number,False,0,Lost demand
+summary_policy_recommendations,total_relevant_cost,float64,Decimal Number,False,0,"Simulated holding, ordering, and shortage costs."
+summary_policy_recommendations,average_inventory_investment,float64,Decimal Number,False,0,Average daily simulated inventory investment.
+summary_policy_recommendations,cost_reduction_pct,float64,Decimal Number,False,0,Cost reduction pct
+summary_policy_recommendations,investment_reduction_pct,float64,Decimal Number,False,0,Investment reduction pct
+summary_shortage_cost_sensitivity,policy,object,Text,False,0,Policy
+summary_shortage_cost_sensitivity,shortage_cost_multiplier,float64,Decimal Number,False,0,Shortage cost multiplier
+summary_shortage_cost_sensitivity,fill_rate_pct,float64,Decimal Number,False,0,"Fulfilled demand divided by total demand, multiplied by 100."
+summary_shortage_cost_sensitivity,lost_demand,int64,Whole Number,False,0,Lost demand
+summary_shortage_cost_sensitivity,adjusted_shortage_cost,float64,Decimal Number,False,0,Adjusted shortage cost
+summary_shortage_cost_sensitivity,adjusted_relevant_cost,float64,Decimal Number,False,0,Adjusted relevant cost

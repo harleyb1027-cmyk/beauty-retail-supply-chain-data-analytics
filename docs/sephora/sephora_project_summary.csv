@@ -1,0 +1,25 @@
+metric,value
+Original catalog products,8494.0
+Cleaned catalog products,8494.0
+Catalog brands,304.0
+Primary categories,9.0
+Original review records,1094411.0
+Potential duplicates removed,224.0
+Cleaned review records,1094187.0
+Reviewed skincare products,2351.0
+Catalog review coverage pct,27.67836119613845
+Out-of-stock products,626.0
+Out-of-stock share pct,7.369908170473276
+Promotional products,270.0
+Average review rating,4.299076848838452
+Recommendation rate pct,83.99538385471881
+Positive review rate pct,82.08185620922201
+Eligible opportunity products,1363.0
+Insufficient evidence products,988.0
+Prioritize products,275.0
+Availability investigation priorities,11.0
+Sensitivity scenarios,9.0
+Sephora Power BI tables,12.0
+Total Power BI tables,39.0
+Sephora DAX measures,18.0
+Sephora relationships,7.0

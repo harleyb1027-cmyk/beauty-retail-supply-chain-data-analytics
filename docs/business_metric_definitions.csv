@@ -1,0 +1,15 @@
+metric,calculation_logic,analytical_scope,interpretation
+Observed Demand,SUM(purchase_count),Historical,"Purchase events, not verified sales units."
+Estimated Sales Value,SUM(estimated_sales_value),Historical,Unspecified monetary units.
+Observed Products,DISTINCTCOUNT(product_id),Historical,Use the demand fact table for date-filtered counts.
+Average Daily Demand,Total demand / selected historical calendar days,Historical,Include calendar days with zero observed demand.
+WAPE,SUM(absolute_error) / SUM(actual),Forecasting,Evaluate one model or strategy and one horizon.
+Forecast Bias,SUM(error) / SUM(actual),Forecasting,Positive values indicate overforecasting.
+MAE,SUM(absolute_error) / COUNT(predictions),Forecasting,Separate daily and cumulative horizon evaluation.
+RMSE,SQRT(SUM(squared_error) / COUNT(predictions)),Forecasting,Do not average precomputed RMSE values.
+Fill Rate,SUM(fulfilled_demand) / SUM(demand),Inventory,Evaluate one inventory policy at a time.
+Average Daily Inventory,SUM(ending_inventory) / DISTINCTCOUNT(date_key),Inventory,Average daily portfolio inventory.
+Average Inventory Investment,SUM(inventory_value) / DISTINCTCOUNT(date_key),Inventory,Average daily simulated monetary investment.
+Relevant Inventory Cost,SUM(relevant_cost),Inventory,"Holding, ordering and shortage costs."
+Cost Reduction,1 - Selected policy cost / P1 baseline cost,Inventory,Compare equivalent analytical scopes.
+Investment Reduction,1 - Selected investment / P1 baseline investment,Inventory,Compare equivalent analytical scopes.

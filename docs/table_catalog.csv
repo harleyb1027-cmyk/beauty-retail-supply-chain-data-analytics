@@ -1,0 +1,28 @@
+table_name,rows,columns,table_type,file_name
+dim_date,166,15,Dimension,dim_date.csv
+dim_product,40777,14,Dimension,dim_product.csv
+dim_forecast_model,7,3,Dimension,dim_forecast_model.csv
+dim_forecast_horizon,2,4,Dimension,dim_forecast_horizon.csv
+dim_inventory_policy,6,6,Dimension,dim_inventory_policy.csv
+dim_segment_policy,10,5,Dimension,dim_segment_policy.csv
+fact_daily_demand,737607,7,Fact,fact_daily_demand.csv
+fact_product_profile,40777,16,Fact,fact_product_profile.csv
+summary_demand_concentration,6,4,Supporting Summary,summary_demand_concentration.csv
+fact_forecast_daily,29400,18,Fact,fact_forecast_daily.csv
+fact_forecast_horizon,2940,17,Fact,fact_forecast_horizon.csv
+fact_final_forecast,630,12,Fact,fact_final_forecast.csv
+fact_forecast_uncertainty,60,11,Fact,fact_forecast_uncertainty.csv
+summary_forecast_performance,64,14,Supporting Summary,summary_forecast_performance.csv
+forecast_model_registry,60,3,Supporting Summary,forecast_model_registry.csv
+dim_supplier_parameters,30,16,Dimension,dim_supplier_parameters.csv
+fact_replenishment_planning,30,73,Fact,fact_replenishment_planning.csv
+fact_inventory_daily,5220,30,Fact,fact_inventory_daily.csv
+summary_inventory_policy,6,20,Supporting Summary,summary_inventory_policy.csv
+summary_safety_stock,3,10,Supporting Summary,summary_safety_stock.csv
+summary_order_quantity,2,4,Supporting Summary,summary_order_quantity.csv
+summary_segment_inventory,36,11,Supporting Summary,summary_segment_inventory.csv
+inventory_stockout_products,6,5,Supporting Summary,inventory_stockout_products.csv
+fact_inventory_sensitivity,54,23,Fact,fact_inventory_sensitivity.csv
+summary_pareto_frontier,5,21,Supporting Summary,summary_pareto_frontier.csv
+summary_policy_recommendations,5,13,Supporting Summary,summary_policy_recommendations.csv
+summary_shortage_cost_sensitivity,42,6,Supporting Summary,summary_shortage_cost_sensitivity.csv

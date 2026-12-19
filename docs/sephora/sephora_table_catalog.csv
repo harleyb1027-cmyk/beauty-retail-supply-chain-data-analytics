@@ -1,0 +1,13 @@
+table_name,table_type,grain,purpose,rows,columns
+dim_sephora_product,Dimension,One row per catalog product,Product attributes and opportunity classification,8494,21
+dim_sephora_review_month,Dimension,One row per calendar month,Historical review calendar,176,6
+dim_sephora_skin_type,Dimension,One row per skin type,Self-reported skin type categories,5,1
+fact_sephora_catalog,Fact,One row per catalog product,"Pricing, engagement and availability snapshot",8494,19
+fact_sephora_review_product,Fact,One row per reviewed product,Lifetime review metrics within downloaded corpus,2351,10
+fact_sephora_review_month,Fact,One row per product and review month,Historical review activity,73272,11
+fact_sephora_review_skin_type,Fact,One row per product and skin type,Review metrics by reported skin type,10696,11
+fact_sephora_opportunity,Fact,One row per reviewed product,Exploratory opportunity scores,2351,9
+summary_sephora_rating_distribution,Summary,One row per star rating,Static overall rating distribution,5,16
+summary_sephora_opportunity_sensitivity,Summary,One row per threshold scenario,Static classification sensitivity analysis,9,9
+summary_sephora_pricing_correlation,Summary,One row per variable pair,Static statistical correlation results,7,9
+summary_sephora_review_coverage,Summary,One row per primary category,Static detailed review coverage,9,4

@@ -1,0 +1,35 @@
+dimension_table,dimension_key,fact_table,foreign_key,cardinality,cross_filter_direction,active,notes
+dim_date,date_key,fact_daily_demand,date_key,One-to-Many,Single,True,
+dim_product,product_id,fact_daily_demand,product_id,One-to-Many,Single,True,
+dim_product,product_id,fact_product_profile,product_id,One-to-Many,Single,True,
+dim_product,product_id,dim_supplier_parameters,product_id,One-to-Many,Single,True,
+dim_product,product_id,fact_replenishment_planning,product_id,One-to-Many,Single,True,
+dim_product,product_id,fact_forecast_uncertainty,product_id,One-to-Many,Single,True,
+dim_product,product_id,forecast_model_registry,product_id,One-to-Many,Single,True,
+dim_product,product_id,inventory_stockout_products,product_id,One-to-Many,Single,True,
+dim_product,product_id,fact_forecast_daily,product_id,One-to-Many,Single,True,
+dim_forecast_model,model_key,fact_forecast_daily,model_key,One-to-Many,Single,True,
+dim_forecast_horizon,horizon,fact_forecast_daily,horizon,One-to-Many,Single,True,
+dim_date,date_key,fact_forecast_daily,date_key,One-to-Many,Single,True,Forecast date or horizon end date
+dim_date,date_key,fact_forecast_daily,forecast_origin_key,One-to-Many,Single,False,Alternative forecast origin date
+dim_product,product_id,fact_forecast_horizon,product_id,One-to-Many,Single,True,
+dim_forecast_model,model_key,fact_forecast_horizon,model_key,One-to-Many,Single,True,
+dim_forecast_horizon,horizon,fact_forecast_horizon,horizon,One-to-Many,Single,True,
+dim_date,date_key,fact_forecast_horizon,date_key,One-to-Many,Single,True,Forecast date or horizon end date
+dim_date,date_key,fact_forecast_horizon,forecast_origin_key,One-to-Many,Single,False,Alternative forecast origin date
+dim_product,product_id,fact_final_forecast,product_id,One-to-Many,Single,True,
+dim_forecast_model,model_key,fact_final_forecast,model_key,One-to-Many,Single,True,
+dim_forecast_horizon,horizon,fact_final_forecast,horizon,One-to-Many,Single,True,
+dim_date,date_key,fact_final_forecast,date_key,One-to-Many,Single,True,Forecast date or horizon end date
+dim_date,date_key,fact_final_forecast,forecast_origin_key,One-to-Many,Single,False,Alternative forecast origin date
+dim_forecast_horizon,horizon,fact_forecast_uncertainty,horizon,One-to-Many,Single,True,
+dim_forecast_horizon,horizon,forecast_model_registry,horizon,One-to-Many,Single,True,
+dim_forecast_horizon,horizon,summary_forecast_performance,horizon,One-to-Many,Single,True,
+dim_product,product_id,fact_inventory_daily,product_id,One-to-Many,Single,True,
+dim_date,date_key,fact_inventory_daily,date_key,One-to-Many,Single,True,
+dim_inventory_policy,policy_key,fact_inventory_daily,policy_key,One-to-Many,Single,True,
+dim_inventory_policy,policy_key,summary_inventory_policy,policy_key,One-to-Many,Single,True,
+dim_inventory_policy,policy_key,fact_inventory_sensitivity,policy_key,One-to-Many,Single,True,
+dim_inventory_policy,policy,summary_segment_inventory,policy,One-to-Many,Single,True,
+dim_inventory_policy,policy,inventory_stockout_products,policy,One-to-Many,Single,True,
+dim_inventory_policy,policy,summary_shortage_cost_sensitivity,policy,One-to-Many,Single,True,
